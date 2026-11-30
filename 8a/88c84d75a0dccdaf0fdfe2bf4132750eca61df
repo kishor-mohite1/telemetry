@@ -1,0 +1,19 @@
+source/dcautil/dca.c
+  s_cb7b30959e323a::t_b4f205bc9861da 1058-1060,1192-1204,1232-1241
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "8a88c84d75a0dccdaf0fdfe2bf4132750eca61df",
+  "prompts": {},
+  "sessions": {
+    "s_cb7b30959e323a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a11f18-647e-74a0-a929-4db9a2e8c146",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "kishor.mohite1 <kishor.mohite@telekom-digital.com>"
+    }
+  }
+}
