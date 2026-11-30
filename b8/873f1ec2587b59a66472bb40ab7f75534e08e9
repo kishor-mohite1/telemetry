@@ -1,0 +1,29 @@
+schemas/t2_reportProfileSchema.schema.json
+  s_cb7b30959e323a::t_db54b05dbea183 41,43
+source/dcautil/dca.c
+  s_cb7b30959e323a::t_c6be872c8815ef 844-908,931-934
+source/reportgen/reportgen.c
+  s_cb7b30959e323a::t_3f269f9b626cce 1096-1104
+source/t2parser/t2parser.c
+  s_cb7b30959e323a::t_b2baf0370bc7da 421-425
+source/utils/t2common.c
+  s_cb7b30959e323a::t_adeecb5e625b9f 197
+source/utils/t2common.h
+  s_cb7b30959e323a::t_f7a5a8cf9fb64b 39-40
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "b8873f1ec2587b59a66472bb40ab7f75534e08e9",
+  "prompts": {},
+  "sessions": {
+    "s_cb7b30959e323a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a11f18-647e-74a0-a929-4db9a2e8c146",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "kishor.mohite1 <kishor.mohite@telekom-digital.com>"
+    }
+  }
+}
