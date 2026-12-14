@@ -1,0 +1,35 @@
+source/bulkdata/profile.c
+  s_3fd6c9df9a79d7::t_b4c0a0ed8df332 1180-1299
+source/bulkdata/profilexconf.c
+  s_3fd6c9df9a79d7::t_188121e350a146 973-983,1167-1229
+source/reportgen/reportgen.c
+  s_3fd6c9df9a79d7::t_49aa3660780faf 1575-1668
+schemas/t2_reportProfileSchema.schema.json
+  s_3fd6c9df9a79d7::t_f1f342ad36d2b1 59
+source/utils/t2common.c
+  s_3fd6c9df9a79d7::t_758d931e66426c 163-175,189-216
+source/utils/t2common.h
+  s_3fd6c9df9a79d7::t_29b313ab782ae5 30,86,89,188-189
+source/t2parser/t2parserxconf.c
+  s_3fd6c9df9a79d7::t_a085e6e10aab43 46,88,97,108-113
+source/t2parser/t2parser.c
+  s_3fd6c9df9a79d7::t_a1aa70f9130711 260,301-306
+source/bulkdata/profilexconf.h
+  s_3fd6c9df9a79d7::t_b7560812109ca3 40-41
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "817e23f3380b72fcc3c2102aca10dd3af23855fe",
+  "prompts": {},
+  "sessions": {
+    "s_3fd6c9df9a79d7": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "c7c1d200-7a9c-4c65-a9b4-68ecc81efbf0",
+        "model": "unknown"
+      },
+      "human_author": "kishor.mohite1 <kishor.mohite@telekom-digital.com>"
+    }
+  }
+}
